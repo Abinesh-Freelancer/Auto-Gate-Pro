@@ -30,6 +30,15 @@ Auto Gate Pro is an Arduino-based automatic gate system that detects an approach
 
 ## Project Status
 Completed – Working Prototype.
+## 📊 Project Presentation
+
+AUTO GATE PRO.pptx
+
+## 📸 Project Gallery
+
+AutoGate Pro-Final.jpeg
+
+Auto-Gate-Pro-Wiring.jpg
 
 ## Developer
 Abineshwaran GD
